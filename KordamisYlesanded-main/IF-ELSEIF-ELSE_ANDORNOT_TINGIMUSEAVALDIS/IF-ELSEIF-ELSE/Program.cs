@@ -11,6 +11,28 @@
             //kui ta on lühem kui 2m, ütle tavaline kolge
             //kui ta on pikem kui 2m, ütle hiiglane
 
+            int kasutajapikkus = 0;
+            Console.WriteLine("Mis sinu pikkus sentimeetrites:");
+            kasutajapikkus = int.Parse(Console.ReadLine());
+            if (kasutajapikkus < 0 ) 
+            {
+                Console.WriteLine("võimatu pikkus");
+            }
+            else if (kasutajapikkus < 1m) 
+            {
+                Console.WriteLine("juntsu");
+            }
+            else if (kasutajapikkus < 2m)
+            { 
+                Console.WriteLine("tavaline kolge");
+            }
+            else if (kasutajapikkus > 2m) 
+            {
+                Console.WriteLine("hiiglane");
+            }
+
+            
+
             /*2. sõnum noorukile*/
             //küsi kasutajalt kui vana ta on
             //küsi kasutajalt praegust aastaarvu
